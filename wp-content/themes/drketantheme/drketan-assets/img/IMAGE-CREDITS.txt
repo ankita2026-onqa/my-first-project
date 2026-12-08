@@ -1,0 +1,16 @@
+Stock images used on the website
+All found via Openverse (openverse.org) with the CC0 / Public Domain filter.
+No attribution is legally required; sources kept here for reference.
+
+banner-blood-cells.jpg     Wikimedia Commons  https://upload.wikimedia.org/wikipedia/commons/3/37/Red_Blood_Cell.jpg
+svc-opd.jpg                Client photo (cropped from img-8.jpeg) – consultation room
+svc-biopsy.jpg             rawpixel (PD)      microscope close-up
+lab.jpg                    rawpixel (PD)      scientist at microscope
+svc-blood-transfusion.jpg  Wikimedia Commons  https://upload.wikimedia.org/wikipedia/commons/d/d0/Blood_bag_2020.jpg
+svc-platelet.jpg           Wikimedia Commons  https://upload.wikimedia.org/wikipedia/commons/9/92/Platelet_Donation.jpg
+svc-chemotherapy.jpg       Wikimedia Commons  https://upload.wikimedia.org/wikipedia/commons/4/48/R-CHOP_infusion_(R,C,H,O_components).jpg
+svc-immunotherapy.jpg      rawpixel (PD)      Sodium chloride IV drip
+svc-bmt.jpg                rawpixel (PD)      colony of embryonic stem cells
+svc-day-care.jpg           rawpixel (PD)      saline infusion
+
+Doctor photos (d-1, d-2, d-3) and logo.png were supplied by the client.
